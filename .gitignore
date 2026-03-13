@@ -1,0 +1,29 @@
+echo. > .gitignore
+```
+
+Open `.gitignore` in VS Code and paste this:
+```
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+postgres_data/
+
+# Logs
+*.log
+logs/
